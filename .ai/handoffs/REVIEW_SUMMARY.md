@@ -18,4 +18,6 @@
 
 Codex 在用户授权范围内维护共享状态。Claude 和 DeepSeek 默认只读，可在各自报告目录提交独立报告，或由 Codex 经明确授权代为存档。审查者不得修改 DECISIONS.md、PROGRESS.md、CURRENT_TASK.md 或 MASTER_CONTEXT.md。
 
+AI 游戏内测试未执行。用户是否已完成游戏测试：待用户提供记录。用户实际测试结果：尚未提供。收到用户记录后按日期、提交哈希、内容、结果和反馈记录；AI 不得声称自行执行测试。静态检查不能替代用户测试，未经用户实际测试不得标记功能为最终完成。
+
 Gameplay testing: NOT PERFORMED — RESERVED FOR USER.
